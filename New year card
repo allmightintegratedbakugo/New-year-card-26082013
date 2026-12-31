@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year 2027</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 28px 18px;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #4b1d3f 0%, #1c0c24 58%, #0d0613 100%);
+      color: #fff6f9;
+      overflow-x: hidden;
+    }
+
+    .glow {
+      position: fixed;
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      filter: blur(95px);
+      opacity: 0.34;
+      pointer-events: none;
+    }
+
+    .glow.one {
+      top: -85px;
+      left: -65px;
+      background: #ff5d9e;
+    }
+
+    .glow.two {
+      bottom: -95px;
+      right: -75px;
+      background: #f5c362;
+    }
+
+    .card {
+      position: relative;
+      width: 100%;
+      max-width: 460px;
+      padding: 34px 26px;
+      border-radius: 28px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 224, 195, 0.28);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.48);
+      text-align: center;
+      animation: riseIn 0.7s ease-out;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      color: #ffd996;
+      background: rgba(255, 217, 150, 0.14);
+      border: 1px solid rgba(255, 217, 150, 0.35);
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 30px;
+      line-height: 1.2;
+      color: #ffe8c2;
+      margin-bottom: 8px;
+    }
+
+    .recipient {
+      font-size: 22px;
+      font-weight: 600;
+      color: #ffa3c8;
+      margin-bottom: 22px;
+    }
+
+    .message {
+      text-align: left;
+      font-size: 16px;
+      line-height: 1.8;
+      color: #fff5f8;
+      padding: 20px 18px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.05);
+      border-left: 3px solid #ff7eb3;
+      margin-bottom: 22px;
+      white-space: pre-line;
+    }
+
+    .footer {
+      font-size: 14px;
+      color: #ead3df;
+    }
+
+    .heart {
+      display: inline-block;
+      color: #ff629e;
+      animation: pulse 1.6s infinite;
+    }
+
+    @keyframes riseIn {
+      from {
+        opacity: 0;
+        transform: translateY(18px) scale(0.97);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.22); }
+    }
+  </style>
+</head>
+<body>
+  <div class="glow one"></div>
+  <div class="glow two"></div>
+
+  <main class="card">
+    <div class="badge">Naya Saal • 2027</div>
+    <h1>Happy New Year</h1>
+    <div class="recipient" id="friendName">Little cutie </div>
+
+    <div class="message" id="personalMessage">Happyyyyyy new year soulmate🥰. You are the best person i met this year. God send a precious gift to bright my life. I wish that you will always be happy in you life. May this new year bring new happiness into your life.you are beautiful person in the world 🥰.</div>
+
+    <p class="footer">Dil se, hamesha <span class="heart">♥</span></p>
+  </main>
+</body>
+</html>
